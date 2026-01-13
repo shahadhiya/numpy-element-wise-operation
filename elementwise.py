@@ -1,0 +1,11 @@
+import numpy as np
+arr1=np.array([1,2,3])
+arr2=np.array([4,5,6])
+addition=np.add(arr1,arr2)
+subtraction=np.subtract(arr1,arr2)
+multiplication=np.multiply(arr1,arr2)
+division=np.divide(arr1,arr2)
+print("addition=",addition)
+print("subtraction=",subtraction)
+print("multiplication=",multiplication)
+print("division",division)
